@@ -58,9 +58,8 @@ const Footer = () => {
             <div>
               <h3 className="text-lg font-heading font-bold mb-4">Office Address</h3>
               <address className="not-italic text-sm text-gray-300 leading-relaxed">
-                Plot No 231/A, 1st Floor MLA Colony,<br />
-                Road No 12, Banjara Hills, Hyderabad,<br />
-                Telangana, India – 500034
+                Plot No 231/A, 1st Floor MLA Colony, Road No 12, Banjara Hills,<br />
+                H, yderabad, Hyderabad, HYDERABAD, Telangana, India, 500034
               </address>
             </div>
 

@@ -92,9 +92,8 @@ const ContactUsPage = () => {
                 </div>
                 <h3 className="text-lg font-bold text-foreground mb-3 tracking-wide">Our Location</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed font-normal">
-                  Plot No 231/A, 1st Floor MLA Colony,<br />
-                  Road No 12, Banjara Hills, Hyderabad,<br />
-                  Telangana, India – 500034
+                  Plot No 231/A, 1st Floor MLA Colony, Road No 12, Banjara Hills,<br />
+                  H, yderabad, Hyderabad, HYDERABAD, Telangana, India, 500034
                 </p>
               </div>
 
